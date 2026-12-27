@@ -35,6 +35,7 @@ Convert to your SIEM with [sigma-cli](https://github.com/SigmaHQ/sigma-cli).
 - [Set up a free Active Directory lab](https://cybersecurityredteam.com/how-to-set-up-a-free-active-directory-lab/)
 - [Detecting Kerberoasting with Event ID 4769](https://cybersecurityredteam.com/detecting-kerberoasting-windows-event-id-4769-defense/)
 - [Detecting and preventing Pass-the-Hash](https://cybersecurityredteam.com/detecting-and-preventing-pass-the-hash/)
+- [Free SOC & Red Team Detection Cheatsheet](https://norte12.gumroad.com/l/soc-cheatsheet-free): 2-page PDF
 - Full toolkit (paid): [Active Directory & BloodHound Defense Toolkit](https://norte12.gumroad.com/l/ad-bloodhound-defense-toolkit-2026)
 
 ## `> cat ./rules-of-engagement`
