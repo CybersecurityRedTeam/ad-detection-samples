@@ -1,0 +1,19 @@
+title: Member Added to Domain Admins
+id: 9ca3cbb2-0f7e-50ed-acf2-672692f9b194
+status: experimental
+description: A member was added to the Domain Admins group. Group name is localized on non-English domains.
+author: Cybersecurity Red Team (cybersecurityredteam.com)
+date: '2026-12-03'
+tags:
+  - attack.t1098
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4728
+    TargetUserName: Domain Admins
+  condition: selection
+falsepositives:
+  - Approved privileged access changes
+level: critical

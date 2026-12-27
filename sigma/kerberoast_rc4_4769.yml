@@ -1,0 +1,24 @@
+title: RC4 Service Ticket Request (Possible Kerberoasting)
+id: a925ec56-33f0-5c4d-a297-b8f76de1ae93
+status: experimental
+description: TGS request with RC4 encryption (0x17) for a service account that is not a computer account
+  or krbtgt. Kerberoasting can also request AES tickets, which this rule does not see.
+author: Cybersecurity Red Team (cybersecurityredteam.com)
+date: '2026-12-03'
+tags:
+  - attack.t1558.003
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4769
+    TicketEncryptionType: '0x17'
+  filter_svc:
+    ServiceName|endswith: $
+  filter_krbtgt:
+    ServiceName: krbtgt
+  condition: selection and not filter_svc and not filter_krbtgt
+falsepositives:
+  - Legacy applications and service accounts that still require RC4
+level: high

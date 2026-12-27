@@ -1,0 +1,26 @@
+title: Possible DCSync by a Non-Computer Account
+id: 674a9fd3-5890-58c9-a75e-6628d50a69a1
+status: experimental
+description: 'Directory replication rights (DS-Replication-Get-Changes / -All) used by an account that
+  is not a computer account. Limitation: excluding every name ending in $ also hides a compromised machine
+  account; replace with a list of your DCs.'
+author: Cybersecurity Red Team (cybersecurityredteam.com)
+date: '2026-12-03'
+tags:
+  - attack.t1003.006
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4662
+    Properties|contains:
+      - 1131f6aa-9c07-11d1-f79f-00c04fc2dcd2
+      - 1131f6ad-9c07-11d1-f79f-00c04fc2dcd2
+  filter_dc:
+    SubjectUserName|endswith: $
+  condition: selection and not filter_dc
+falsepositives:
+  - Directory synchronization accounts such as Microsoft Entra Connect (MSOL_*)
+  - Backup or identity tools granted replication rights
+level: critical

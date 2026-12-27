@@ -1,0 +1,22 @@
+title: RC4 TGT Request Without Pre-Authentication (Possible AS-REP Roasting)
+id: 7f7d1df1-0eaa-558c-a1a4-cfaacd166f9e
+status: experimental
+description: TGT issued with RC4 to a user account that does not require Kerberos pre-authentication.
+author: Cybersecurity Red Team (cybersecurityredteam.com)
+date: '2026-12-03'
+tags:
+  - attack.t1558.004
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4768
+    PreAuthType: '0'
+    TicketEncryptionType: '0x17'
+  filter_comp:
+    TargetUserName|endswith: $
+  condition: selection and not filter_comp
+falsepositives:
+  - Accounts deliberately configured without pre-authentication for legacy systems
+level: high

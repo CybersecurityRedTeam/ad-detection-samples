@@ -1,0 +1,18 @@
+title: Windows Security Audit Log Cleared
+id: cf84a6d3-2f24-511e-a7a4-587ab65057e0
+status: experimental
+description: The Security event log was cleared. Raise priority when the host is a domain controller.
+author: Cybersecurity Red Team (cybersecurityredteam.com)
+date: '2026-12-03'
+tags:
+  - attack.t1070.001
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 1102
+  condition: selection
+falsepositives:
+  - Planned maintenance or imaging of a host
+level: critical
