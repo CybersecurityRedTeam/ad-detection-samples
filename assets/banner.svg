@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Active Directory detection samples: five Sigma rules">
+  <style>
+    text { font-family: Consolas, 'Courier New', monospace; fill: #c9d1d9; font-size: 22px; }
+    .r { fill: #ff3b3b; } .g { fill: #3fb950; } .d { fill: #6e7681; }
+    .t { font-size: 54px; font-weight: bold; fill: #ffffff; letter-spacing: 3px; }
+    .l { animation: in .4s ease both; }
+    .l2 { animation-delay: .6s; } .l3 { animation-delay: 1.2s; } .l4 { animation-delay: 1.8s; }
+    .l5 { animation-delay: 2.4s; } .l6 { animation-delay: 3s; }
+    .c { animation: blink 1s steps(1) infinite; }
+    @keyframes in { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <rect width="1200" height="360" rx="14" fill="#0d1117"/>
+  <rect x="1" y="1" width="1198" height="358" rx="13" fill="none" stroke="#ff3b3b" stroke-opacity=".5" stroke-width="2"/>
+  <circle cx="30" cy="28" r="7" fill="#ff5f56"/><circle cx="54" cy="28" r="7" fill="#ffbd2e"/><circle cx="78" cy="28" r="7" fill="#27c93f"/>
+  <text class="d" x="600" y="35" text-anchor="middle">operator@redteam: ~</text>
+  <line x1="0" y1="54" x2="1200" y2="54" stroke="#30363d"/>
+  <g class="l"><text x="40" y="100"><tspan class="r">┌──(operator㉿redteam)-[~]</tspan></text>
+  <text x="40" y="128"><tspan class="r">└─$</tspan> ls ./sigma</text></g>
+  <g class="l l2"><text class="t" x="40" y="192">AD <tspan class="r">DETECTION</tspan> SAMPLES</text></g>
+  <g class="l l3"><text x="40" y="236"><tspan class="r">└─$</tspan> cat scope.txt</text></g>
+  <g class="l l4"><text x="40" y="268" class="g">Five Sigma rules for Active Directory attack signals.</text></g>
+  <g class="l l5"><text x="40" y="304" class="d">[+] DCSync   [+] Kerberoasting   [+] AS-REP   [+] Domain Admins   [+] Log clearing</text></g>
+  <g class="l l6"><text x="40" y="336"><tspan class="r">└─$</tspan> <tspan class="c">█</tspan></text></g>
+</svg>

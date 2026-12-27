@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="36" viewBox="0 0 80 36" role="img" aria-label="X">
+  <rect x="1" y="1" width="78" height="34" rx="6" fill="#0d1117" stroke="#ff3b3b" stroke-width="1.5"/>
+  <path fill="#ffffff" d="M15 9h6l5 6.8L31.8 9H34l-7 8.1L35 27h-6l-5.4-7.2L17.4 27h-2.2l7.4-8.5zm3.2 1.6 11.6 14.8h2L20.2 10.6z"/>
+  <text x="44" y="23" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#ffffff">X</text>
+</svg>
